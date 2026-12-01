@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-playfair), Georgia, "Liberation Serif", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #fff8f8;
+    color: #1e1b1c;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes gentle-shimmer {
+  0%,
+  100% {
+    box-shadow: 0 0 0 2px rgba(204, 168, 48, 0.55),
+      0 8px 18px -4px rgba(212, 175, 55, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 2px rgba(204, 168, 48, 0.9),
+      0 10px 24px -2px rgba(212, 175, 55, 0.42);
+  }
+}
+
+.card-today-glow {
+  animation: gentle-shimmer 2.8s ease-in-out infinite;
+}

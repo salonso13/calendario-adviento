@@ -117,7 +117,7 @@ npm run build
 
 El archivo `vercel.json` programa la ejecución diaria de `/api/cron/telegram-reminder`:
 
-- **Horario:** `0 7 * * *` (7:00 UTC = **8:00 AM** en `Europe/Madrid` durante diciembre).
+- **Horario:** `0 6 * * *` (6:00 UTC = **7:00 AM** en `Europe/Madrid` durante diciembre).
 - **Seguridad:** exige `Authorization: Bearer <CRON_SECRET>` (enviado automáticamente por Vercel Cron) o `?secret=<CRON_SECRET>`.
 - **Botón inline en Telegram:** cuando `NEXT_PUBLIC_APP_URL` es una URL pública (`https://...`), el mensaje incluye un botón inline para abrir la web directamente (Telegram no permite URLs `localhost` en botones inline).
 
